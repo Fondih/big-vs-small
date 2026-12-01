@@ -28,6 +28,7 @@ while running:
 
     screen.fill("black")
     pygame.draw.circle(screen, CIRCLE_COLOR, (WIDTH // 2, HEIGHT // 2), 80)
+    pygame.draw.circle(screen, "red", (WIDTH // 2+80, HEIGHT // 2), 80)
 
 
     # flip() the display to put your work on screen

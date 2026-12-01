@@ -6,11 +6,11 @@ pygame.init()
 
 WIDTH = 1280
 HEIGHT = 720
-CIRCLE_COLOR = (255, 111, 97)  # coral, as (red, green, blue) from 0 to 255
+CIRCLE_COLOR = (255, 200, 97)  # coral, as (red, green, blue) from 0 to 255
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 clock = pygame.time.Clock()
 running = True
-pygame.display.set_caption("My first game!")
+pygame.display.set_caption("Third death star")
 
 
 while running:
@@ -27,8 +27,8 @@ while running:
     # draw
 
     screen.fill("black")
-    pygame.draw.circle(screen, CIRCLE_COLOR, (WIDTH // 2, HEIGHT // 2), 80)
-    pygame.draw.circle(screen, "red", (WIDTH // 2+80, HEIGHT // 2), 80)
+    pygame.draw.circle(screen, CIRCLE_COLOR, (WIDTH // 2, HEIGHT // 2), 100)
+    
 
 
     # flip() the display to put your work on screen
